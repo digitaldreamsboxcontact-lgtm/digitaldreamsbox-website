@@ -104,8 +104,8 @@ TEMPLATE = """<!doctype html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
   <meta name="theme-color" content="#0B1526">
 
-  <title>Fiche Google Business à {nom} — Digital Dreamsbox | Essai 2 mois sans engagement</title>
-  <meta name="description" content="Votre fiche Google Business à {nom} tourne toute l'année sans que vous leviez le petit doigt. Publications, avis, photos. Essai 2 mois sans engagement. Artisans et PME de {nom}, {region}.">
+  <title>Fiche Google Business à {nom} | Digital Dreamsbox</title>
+  <meta name="description" content="Votre fiche Google Business à {nom}, gérée toute l'année : publications, avis, photos. Essai de 2 mois sans engagement, pour artisans et PME.">
   <link rel="canonical" href="https://digitaldreamsbox.com/fiche-google-business-{slug}.html">
 
   <meta property="og:type" content="website">
@@ -113,13 +113,13 @@ TEMPLATE = """<!doctype html>
   <meta property="og:title" content="Fiche Google Business à {nom} — Digital Dreamsbox">
   <meta property="og:description" content="Votre fiche Google tourne 52 semaines par an. Vous ne touchez à rien. Essai 2 mois sans engagement. {nom}, {region}.">
   <meta property="og:url" content="https://digitaldreamsbox.com/fiche-google-business-{slug}.html">
-  <meta property="og:image" content="https://digitaldreamsbox.com/assets/og-image.webp">
+  <meta property="og:image" content="https://digitaldreamsbox.com/assets/og/default.jpg">
   <meta property="og:site_name" content="Digital Dreamsbox">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Fiche Google Business à {nom} — Digital Dreamsbox">
   <meta name="twitter:description" content="Votre fiche Google tourne 52 semaines par an. Essai 2 mois sans engagement. {nom}.">
-  <meta name="twitter:image" content="https://digitaldreamsbox.com/assets/og-image.webp">
+  <meta name="twitter:image" content="https://digitaldreamsbox.com/assets/og/default.jpg">
 
   <link rel="icon" type="image/x-icon" href="favicon.ico" /><link rel="icon" type="image/png" href="favicon-light.png">
   <link rel="apple-touch-icon" href="favicon-light.png">

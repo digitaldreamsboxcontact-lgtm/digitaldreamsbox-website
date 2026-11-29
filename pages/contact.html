@@ -14,7 +14,11 @@
   <meta property="og:title" content="Nous contacter — Digital Dreamsbox" />
   <meta property="og:description" content="Discutons de votre projet. Un échange de 30 minutes, sans engagement." />
   <meta property="og:url" content="https://digitaldreamsbox.com/pages/contact.html" />
-  <meta property="og:image" content="https://digitaldreamsbox.com/assets/og-image.webp" />
+  <meta property="og:image" content="https://digitaldreamsbox.com/assets/og/default.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Digital Dreamsbox, agence web et de communication à Sarrebourg">
 
   <link rel="icon" type="image/x-icon" href="../favicon.ico" /><link rel="icon" type="image/png" href="../favicon-light.png" />
   <link rel="apple-touch-icon" href="../favicon-light.png" />
@@ -195,7 +199,7 @@
       <h3>Votre projet</h3>
       <p class="sub">Réponse écrite sous 24 h ouvrées.</p>
 
-      <form id="contact-form" class="form" novalidate action="https://formspree.io/f/xaqzyzgk" method="POST">
+      <form id="contact-form" data-progressive class="form" novalidate action="https://formspree.io/f/xaqzyzgk" method="POST">
         <div class="field">
           <label for="f-name">Nom &amp; prénom</label>
           <input id="f-name" name="name" type="text" required autocomplete="name">
@@ -208,11 +212,13 @@
           <label for="f-email">Email</label>
           <input id="f-email" name="email" type="email" required autocomplete="email">
         </div>
-        <div class="field">
+        <p class="pf-hint">Dès votre email saisi, les dernières questions apparaissent.</p>
+        <div class="pf-more"><div class="pf-inner">
+          <div class="field">
           <label for="f-phone">Téléphone</label>
           <input id="f-phone" name="phone" type="tel" autocomplete="tel">
         </div>
-        <div class="field">
+          <div class="field">
           <label for="f-need">Le sujet</label>
           <select id="f-need" name="need" required>
             <option value="">— Choisir —</option>
@@ -222,25 +228,22 @@
             <option>Plusieurs / je ne sais pas encore</option>
           </select>
         </div>
-        <div class="field">
+          <div class="field">
           <label for="f-msg">Votre projet en quelques mots</label>
           <textarea id="f-msg" name="message" required></textarea>
         </div>
-
-        <!-- honeypot -->
-        <input type="hidden" name="_next" value="https://digitaldreamsbox.com/pages/merci.html">
-        <div class="honeypot" aria-hidden="true">
-          <label>Ne pas remplir<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-        </div>
-
-        <div class="form-actions">
+          <div class="form-actions">
           <small>En envoyant, vous acceptez notre politique de confidentialité.</small>
           <button type="submit" class="btn btn-primary">
             Envoyer
             <svg class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
           </button>
         </div>
-
+        </div></div>
+        <input type="hidden" name="_next" value="https://digitaldreamsbox.com/pages/merci.html">
+        <div class="honeypot" aria-hidden="true">
+          <label>Ne pas remplir<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        </div>
         <div class="form-success" role="status">Message reçu — on revient vers vous sous 24 h ouvrées.</div>
       </form>
     </div>
@@ -289,7 +292,7 @@
           <span>Êtes-vous disponibles pour des clients hors Sarrebourg ?</span>
           <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
         </button>
-        <div class="faq-a"><div class="faq-a-inner">Oui. Notre zone d'intervention couvre la Moselle, le Bas-Rhin et la Meurthe-et-Moselle (100 km autour de Sarrebourg). Nous travaillons aussi à distance partout en France, avec un rendez-vous physique en début et fin de projet.</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Oui. Notre zone d'intervention couvre la Moselle, le Bas-Rhin et la Meurthe-et-Moselle. Nous travaillons aussi à distance partout en France, avec un rendez-vous physique en début et fin de projet.</div></div>
       </div>
 
       <div class="faq-item">

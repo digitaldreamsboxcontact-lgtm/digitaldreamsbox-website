@@ -4,24 +4,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
   <meta name="theme-color" content="#0B1526">
 
-  <title>Automatisation pour artisans et PME — Digital Dreamsbox | Moselle & Grand Est</title>
-  <meta name="description" content="Gagnez 10 à 15 heures par semaine grâce à des outils automatisés sur mesure. Relances clients, assistant WhatsApp, devis auto, tableaux de bord. Audit gratuit sans engagement. Artisans et PME de Moselle et Grand Est.">
+  <title>Automatisation pour artisans et PME | Digital Dreamsbox</title>
+  <meta name="description" content="Gagnez 10 à 15 heures par semaine : relances clients, assistant WhatsApp, devis automatiques, tableaux de bord. Audit gratuit sans engagement.">
   <link rel="canonical" href="https://digitaldreamsbox.com/automatisation-pme-artisan.html">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:title" content="Automatisation pour artisans et PME — Digital Dreamsbox">
-  <meta property="og:description" content="Gagnez 10 à 15 heures par semaine. Relances auto, assistant WhatsApp, devis automatisé. Audit gratuit sans engagement. Moselle & Grand Est.">
+  <meta property="og:description" content="Gagnez 10 à 15 heures par semaine : relances clients, assistant WhatsApp, devis automatiques, tableaux de bord. Audit gratuit sans engagement.">
   <meta property="og:url" content="https://digitaldreamsbox.com/automatisation-pme-artisan.html">
-  <meta property="og:image" content="https://digitaldreamsbox.com/assets/og-image.webp">
+  <meta property="og:image" content="https://digitaldreamsbox.com/assets/og/default.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Digital Dreamsbox, agence web et de communication à Sarrebourg">
   <meta property="og:site_name" content="Digital Dreamsbox">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Automatisation pour artisans et PME — Digital Dreamsbox">
-  <meta name="twitter:description" content="Gagnez 10 à 15 heures par semaine. Audit gratuit sans engagement. Moselle & Grand Est.">
-  <meta name="twitter:image" content="https://digitaldreamsbox.com/assets/og-image.webp">
+  <meta name="twitter:description" content="Gagnez 10 à 15 heures par semaine : relances clients, assistant WhatsApp, devis automatiques, tableaux de bord. Audit gratuit sans engagement.">
+  <meta name="twitter:image" content="https://digitaldreamsbox.com/assets/og/default.jpg">
+  <meta name="twitter:image:alt" content="Digital Dreamsbox, agence web et de communication à Sarrebourg">
 
   <!-- Favicon -->
   <link rel="icon" type="image/x-icon" href="favicon.ico" /><link rel="icon" type="image/png" href="favicon-light.png">
@@ -727,7 +732,7 @@
     <div class="contact-card reveal" style="--rd:200ms;">
       <h3>Réserver l'audit gratuit</h3>
       <p class="sub">30 minutes. Sans engagement. Réponse sous 24 h ouvrées.</p>
-      <form id="contact-form" class="form" novalidate action="https://formspree.io/f/xaqzyzgk" method="POST">
+      <form id="contact-form" data-progressive class="form" novalidate action="https://formspree.io/f/xaqzyzgk" method="POST">
         <div class="field">
           <label for="f-name">Nom &amp; prénom</label>
           <input id="f-name" name="name" type="text" required autocomplete="name">
@@ -737,14 +742,16 @@
           <input id="f-company" name="company" type="text" autocomplete="organization">
         </div>
         <div class="field">
-          <label for="f-phone">Téléphone</label>
-          <input id="f-phone" name="phone" type="tel" required autocomplete="tel">
-        </div>
-        <div class="field">
           <label for="f-email">Email</label>
           <input id="f-email" name="email" type="email" autocomplete="email">
         </div>
-        <div class="field">
+        <p class="pf-hint">Dès votre email saisi, les dernières questions apparaissent.</p>
+        <div class="pf-more"><div class="pf-inner">
+          <div class="field">
+          <label for="f-phone">Téléphone</label>
+          <input id="f-phone" name="phone" type="tel" required autocomplete="tel">
+        </div>
+          <div class="field">
           <label for="f-need">Ce qui vous prend le plus de temps en ce moment</label>
           <select id="f-need" name="need" required>
             <option value="">Sélectionner</option>
@@ -756,17 +763,18 @@
             <option>Je ne sais pas encore, c'est pour ça que je demande l'audit</option>
           </select>
         </div>
-        <input type="hidden" name="source_page" value="automatisation-pme-artisan">
-        <input type="hidden" name="_next" value="https://digitaldreamsbox.com/pages/merci.html">
-        <div class="honeypot" aria-hidden="true">
-          <label>Ne pas remplir<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-        </div>
-        <div class="form-actions">
+          <div class="form-actions">
           <small>En envoyant, vous acceptez notre politique de confidentialité.</small>
           <button type="submit" class="btn btn-primary">
             Réserver l'audit
             <svg class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"></path></svg>
           </button>
+        </div>
+        </div></div>
+        <input type="hidden" name="source_page" value="automatisation-pme-artisan">
+        <input type="hidden" name="_next" value="https://digitaldreamsbox.com/pages/merci.html">
+        <div class="honeypot" aria-hidden="true">
+          <label>Ne pas remplir<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
         </div>
         <div class="form-success" role="status">Demande reçue. On vous recontacte sous 24 h ouvrées pour fixer le créneau.</div>
       </form>
@@ -788,6 +796,13 @@
       <a href="automatisation-saverne.html" class="btn btn-ghost">Saverne</a>
       <a href="index.html" class="btn btn-ghost">Retour à l'accueil</a>
     </div>
+  </div>
+</section>
+
+<!-- LIENS PAR VILLE -->
+<section style="padding:36px 0 44px; border-top:1px solid var(--rule);">
+  <div class="shell" style="text-align:center;">
+    <p style="color:var(--white-55); font-size:.82rem; line-height:2; max-width:900px; margin:0 auto;"><span style="color:var(--white-70);">Dans votre ville :</span> <a href="automatisation-sarrebourg.html" style="color:inherit;text-decoration:none;">Sarrebourg</a> · <a href="automatisation-sarreguemines.html" style="color:inherit;text-decoration:none;">Sarreguemines</a> · <a href="automatisation-forbach.html" style="color:inherit;text-decoration:none;">Forbach</a> · <a href="automatisation-saint-avold.html" style="color:inherit;text-decoration:none;">Saint-Avold</a> · <a href="automatisation-saverne.html" style="color:inherit;text-decoration:none;">Saverne</a> · <a href="automatisation-dieuze.html" style="color:inherit;text-decoration:none;">Dieuze</a> · <a href="automatisation-morhange.html" style="color:inherit;text-decoration:none;">Morhange</a> · <a href="automatisation-nancy.html" style="color:inherit;text-decoration:none;">Nancy</a></p>
   </div>
 </section>
 

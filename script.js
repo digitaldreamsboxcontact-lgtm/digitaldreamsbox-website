@@ -415,6 +415,36 @@
     });
   }
 
+  /* ── 11ter. Formulaire progressif : le reste s'affiche une fois l'email saisi ─── */
+  (function () {
+    var pf = document.querySelector('form[data-progressive]');
+    if (!pf) return;
+    var more = pf.querySelector('.pf-more'),
+        mail = pf.querySelector('input[type="email"]'),
+        hint = pf.querySelector('.pf-hint');
+    if (!more || !mail) return;
+    more.setAttribute('inert', '');
+    var timer = null;
+    function ok() { return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail.value.trim()); }
+    function open() {
+      if (more.classList.contains('is-open')) return;
+      more.classList.add('is-open');
+      more.removeAttribute('inert');
+      if (hint) hint.classList.add('is-gone');
+    }
+    mail.addEventListener('input', function () {
+      clearTimeout(timer);
+      if (ok()) timer = setTimeout(open, 700);
+    });
+    mail.addEventListener('blur', function () { if (ok()) open(); });
+    mail.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' && !more.classList.contains('is-open')) {
+        e.preventDefault();
+        if (ok()) open();
+      }
+    });
+  })();
+
   /* ── 11bis. Google Ads : suivi des clics tel:/mailto: ─────── */
   document.addEventListener('click', function (e) {
     var link = e.target.closest && e.target.closest('a[href]');

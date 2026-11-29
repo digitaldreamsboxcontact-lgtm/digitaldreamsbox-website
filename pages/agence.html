@@ -14,7 +14,11 @@
   <meta property="og:title" content="Agence Digital Dreamsbox — Sarrebourg" />
   <meta property="og:description" content="Une équipe basée en Moselle. La méthode, les principes, l'équipe." />
   <meta property="og:url" content="https://digitaldreamsbox.com/pages/agence.html" />
-  <meta property="og:image" content="https://digitaldreamsbox.com/assets/og-image.webp" />
+  <meta property="og:image" content="https://digitaldreamsbox.com/assets/og/default.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Digital Dreamsbox, agence web et de communication à Sarrebourg">
 
   <link rel="icon" type="image/x-icon" href="../favicon.ico" /><link rel="icon" type="image/png" href="../favicon-light.png" />
   <link rel="apple-touch-icon" href="../favicon-light.png" />
@@ -196,7 +200,7 @@
     <div>
       <div class="about-facts">
         <div class="about-fact reveal"><div class="v">100%</div><div class="k">Adaptable</div><div class="d">Déplacements sur site, visioconférence ou échanges flexibles selon votre organisation.</div></div>
-        <div class="about-fact reveal" style="--rd:80ms;"><div class="v">100<small style="font-size:0.5em; vertical-align:middle;">km</small></div><div class="k">Rayon d'intervention</div><div class="d">Moselle, Bas-Rhin, Meurthe-et-Moselle.</div></div>
+        <div class="about-fact reveal" style="--rd:80ms;"><div class="v">3</div><div class="k">Départements couverts</div><div class="d">Moselle, Bas-Rhin, Meurthe-et-Moselle.</div></div>
         <div class="about-fact reveal" style="--rd:160ms;"><div class="v">1</div><div class="k">Interlocuteur</div><div class="d">Du cadrage à la mise en ligne.</div></div>
         <div class="about-fact reveal" style="--rd:240ms;"><div class="v">90<small style="font-size:0.5em; vertical-align:middle;">j</small></div><div class="k">Suivi post-livraison</div><div class="d">On reste avec vous après le lancement.</div></div>
       </div>
@@ -292,20 +296,30 @@
     <div class="contact-card reveal from-r" style="--rd:200ms;">
       <h3>Demander un devis</h3>
       <p class="sub">Réponse écrite sous 24 h ouvrées.</p>
-      <form id="contact-form" class="form" novalidate action="https://formspree.io/f/xaqzyzgk" method="POST">
+      <form id="contact-form" data-progressive class="form" novalidate action="https://formspree.io/f/xaqzyzgk" method="POST">
         <div class="field"><label for="f-name">Nom &amp; prénom</label><input id="f-name" name="name" type="text" required /></div>
         <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" required /></div>
-        <div class="field"><label for="f-phone">Téléphone</label><input id="f-phone" name="phone" type="tel" /></div>
-        <div class="field"><label for="f-msg">Votre projet</label><textarea id="f-msg" name="message" required></textarea></div>
-        <input type="hidden" name="_next" value="https://digitaldreamsbox.com/pages/merci.html">
-        <div class="honeypot" aria-hidden="true"><label>Ne pas remplir<input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
-        <div class="form-actions">
+        <p class="pf-hint">Dès votre email saisi, les dernières questions apparaissent.</p>
+        <div class="pf-more"><div class="pf-inner">
+          <div class="field"><label for="f-phone">Téléphone</label><input id="f-phone" name="phone" type="tel" /></div>
+          <div class="field"><label for="f-msg">Votre projet</label><textarea id="f-msg" name="message" required></textarea></div>
+          <div class="form-actions">
           <small>RGPD — confidentialité respectée.</small>
           <button type="submit" class="btn btn-primary">Envoyer<svg class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg></button>
         </div>
+        </div></div>
+        <input type="hidden" name="_next" value="https://digitaldreamsbox.com/pages/merci.html">
+        <div class="honeypot" aria-hidden="true"><label>Ne pas remplir<input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
         <div class="form-success" role="status">Message reçu — on revient vers vous sous 24 h ouvrées.</div>
       </form>
     </div>
+  </div>
+</section>
+
+<!-- LIENS PAR VILLE -->
+<section style="padding:36px 0 44px; border-top:1px solid var(--rule);">
+  <div class="shell" style="text-align:center;">
+    <p style="color:var(--white-55); font-size:.82rem; line-height:2; max-width:900px; margin:0 auto;"><span style="color:var(--white-70);">Où nous intervenons :</span> <a href="../agence-web-sarrebourg.html" style="color:inherit;text-decoration:none;">Sarrebourg</a> · <a href="../agence-web-metz.html" style="color:inherit;text-decoration:none;">Metz</a> · <a href="../agence-web-nancy.html" style="color:inherit;text-decoration:none;">Nancy</a> · <a href="../agence-web-sarreguemines.html" style="color:inherit;text-decoration:none;">Sarreguemines</a> · <a href="../agence-web-forbach.html" style="color:inherit;text-decoration:none;">Forbach</a> · <a href="../agence-web-saint-avold.html" style="color:inherit;text-decoration:none;">Saint-Avold</a> · <a href="../agence-web-saverne.html" style="color:inherit;text-decoration:none;">Saverne</a> · <a href="../agence-web-phalsbourg.html" style="color:inherit;text-decoration:none;">Phalsbourg</a> · <a href="../agence-web-dieuze.html" style="color:inherit;text-decoration:none;">Dieuze</a> · <a href="../agence-web-sarre-union.html" style="color:inherit;text-decoration:none;">Sarre-Union</a> · <a href="../agence-web-luneville.html" style="color:inherit;text-decoration:none;">Lunéville</a> · <a href="../agence-web-mittersheim.html" style="color:inherit;text-decoration:none;">Mittersheim</a> · <a href="../agence-web-morhange.html" style="color:inherit;text-decoration:none;">Morhange</a> · <a href="../agence-web-chateau-salins.html" style="color:inherit;text-decoration:none;">Château-Salins</a> · <a href="../agence-web-bitche.html" style="color:inherit;text-decoration:none;">Bitche</a> · <a href="../agence-web-puttelange.html" style="color:inherit;text-decoration:none;">Puttelange-aux-Lacs</a> · <a href="../agence-web-sarralbe.html" style="color:inherit;text-decoration:none;">Sarralbe</a> · <a href="../agence-web-obernai.html" style="color:inherit;text-decoration:none;">Obernai</a> · <a href="../agence-web-molsheim.html" style="color:inherit;text-decoration:none;">Molsheim</a> · <a href="../agence-web-selestat.html" style="color:inherit;text-decoration:none;">Sélestat</a></p>
   </div>
 </section>
 

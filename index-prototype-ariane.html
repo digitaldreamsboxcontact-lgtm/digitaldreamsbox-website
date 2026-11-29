@@ -104,8 +104,8 @@
         <span class="v">Sarrebourg (57)</span>
       </div>
       <div>
-        <span class="k">Rayon d'intervention</span>
-        <span class="v">100 km · Grand Est</span>
+        <span class="k">Zone d'intervention</span>
+        <span class="v">Grand Est</span>
       </div>
       <div>
         <span class="k">Délai moyen</span>
@@ -199,8 +199,8 @@ Notre rôle, c’est de rendre votre communication plus simple, plus crédible e
           <div class="d">Déplacement sur site, visioconférence ou échange flexible selon votre organisation.</div>
         </div>
         <div class="about-fact reveal" style="--rd:80ms;">
-          <div class="v">100km</div>
-          <div class="k">Rayon d'intervention</div>
+          <div class="v">3</div>
+          <div class="k">Départements couverts</div>
           <div class="d">Moselle, Bas-Rhin, Meurthe-et-Moselle.</div>
         </div>
         <div class="about-fact reveal" style="--rd:160ms;">
@@ -368,7 +368,7 @@ Vous savez à chaque instant ce qui est activé et pourquoi, construit pour êtr
           <span>Êtes-vous disponibles pour des clients hors Sarrebourg ?</span>
           <span class="ic"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></span>
         </button>
-        <div class="faq-a"><div class="faq-a-inner">Oui. Notre zone d'intervention couvre la Moselle, le Bas-Rhin et la Meurthe-et-Moselle (100 km autour de Sarrebourg). Nous travaillons aussi à distance partout en France, avec un rendez-vous physique en début et fin de projet.</div></div>
+        <div class="faq-a"><div class="faq-a-inner">Oui. Notre zone d'intervention couvre la Moselle, le Bas-Rhin et la Meurthe-et-Moselle. Nous travaillons aussi à distance partout en France, avec un rendez-vous physique en début et fin de projet.</div></div>
       </div>
 
       <div class="faq-item">
@@ -449,7 +449,7 @@ Vous savez à chaque instant ce qui est activé et pourquoi, construit pour êtr
       <h3>Demander un devis</h3>
       <p class="sub">Réponse écrite sous 24 h ouvrées.</p>
 
-      <form id="contact-form" class="form" novalidate action="https://formspree.io/f/xaqzyzgk" method="POST">
+      <form id="contact-form" data-progressive class="form" novalidate action="https://formspree.io/f/xaqzyzgk" method="POST">
         <div class="field">
           <label for="f-name">Nom &amp; prénom</label>
           <input id="f-name" name="name" type="text" required="" autocomplete="name">
@@ -462,11 +462,13 @@ Vous savez à chaque instant ce qui est activé et pourquoi, construit pour êtr
           <label for="f-email">Email</label>
           <input id="f-email" name="email" type="email" required="" autocomplete="email">
         </div>
-        <div class="field">
+        <p class="pf-hint">Dès votre email saisi, les dernières questions apparaissent.</p>
+        <div class="pf-more"><div class="pf-inner">
+          <div class="field">
           <label for="f-phone">Téléphone</label>
           <input id="f-phone" name="phone" type="tel" autocomplete="tel">
         </div>
-        <div class="field">
+          <div class="field">
           <label for="f-need">Le sujet</label>
           <select id="f-need" name="need" required="">
             <option value="">— Choisir —</option>
@@ -476,25 +478,22 @@ Vous savez à chaque instant ce qui est activé et pourquoi, construit pour êtr
             <option>Plusieurs / je ne sais pas encore</option>
           </select>
         </div>
-        <div class="field">
+          <div class="field">
           <label for="f-msg">Votre projet en quelques mots</label>
           <textarea id="f-msg" name="message" required=""></textarea>
         </div>
-
-        <!-- honeypot -->
-        <input type="hidden" name="_next" value="https://digitaldreamsbox.com/pages/merci.html">
-        <div class="honeypot" aria-hidden="true">
-          <label>Ne pas remplir<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-        </div>
-
-        <div class="form-actions">
+          <div class="form-actions">
           <small>En envoyant, vous acceptez notre politique de confidentialité.</small>
           <button type="submit" class="btn btn-primary">
             Envoyer
             <svg class="arr" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"></path></svg>
           </button>
         </div>
-
+        </div></div>
+        <input type="hidden" name="_next" value="https://digitaldreamsbox.com/pages/merci.html">
+        <div class="honeypot" aria-hidden="true">
+          <label>Ne pas remplir<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+        </div>
         <div class="form-success" role="status">Message reçu — on revient vers vous sous 24 h ouvrées.</div>
       </form>
     </div>
