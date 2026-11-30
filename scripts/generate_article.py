@@ -717,9 +717,9 @@ def h1_html(topic):
     """H1 complet : le début du titre (mot-clé principal) + la fin mise en couleur."""
     end_plain = re.sub(r'<[^>]+>', '', topic['h1_end']).rstrip('.')
     title = topic['title']
-    if end_plain and title.endswith(end_plain):
+    if end_plain and title.lower().endswith(end_plain.lower()):
         return html_escape(title[:-len(end_plain)]) + topic['h1_end']
-    return topic['h1_end']
+    return topic['h1_end'][:1].upper() + topic['h1_end'][1:]
 
 def get_article_data(topic):
     return ARTICLES_DATA[topic['slug']]
