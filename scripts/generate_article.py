@@ -718,7 +718,8 @@ def h1_html(topic):
     end_plain = re.sub(r'<[^>]+>', '', topic['h1_end']).rstrip('.')
     title = topic['title']
     if end_plain and title.lower().endswith(end_plain.lower()):
-        return html_escape(title[:-len(end_plain)]) + topic['h1_end']
+        res = html_escape(title[:-len(end_plain)]) + topic['h1_end']
+        return res[:1].upper() + res[1:]
     return topic['h1_end'][:1].upper() + topic['h1_end'][1:]
 
 def get_article_data(topic):
