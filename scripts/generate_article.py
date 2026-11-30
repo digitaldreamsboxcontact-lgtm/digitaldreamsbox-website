@@ -668,6 +668,16 @@ ARTICLES_DATA = {
 MONTHS_FR = ['janvier','février','mars','avril','mai','juin',
              'juillet','août','septembre','octobre','novembre','décembre']
 
+# ── Articles ajoutés après coup (planifiés par date) ──────────────────────
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+try:
+    from articles_2027 import NEW_TOPICS, NEW_DATA
+    TOPICS = TOPICS + NEW_TOPICS
+    ARTICLES_DATA.update(NEW_DATA)
+except ImportError:
+    pass
+
 def load_state():
     if os.path.exists(STATE_FILE):
         with open(STATE_FILE, encoding='utf-8') as f:
@@ -680,11 +690,36 @@ def save_state(state):
 
 def pick_topic(state):
     used = state.get('used_slugs', [])
+    today = datetime.date.today().isoformat()
     for t in TOPICS:
-        if t['slug'] not in used:
+        if t['slug'] not in used and t.get('not_before', '0000-00-00') <= today:
             return t
-    state['used_slugs'] = []
-    return TOPICS[0]
+    # Stock épuisé : ne JAMAIS recycler (ça réécrit d'anciens articles avec une nouvelle date)
+    return None
+
+def seo_title(topic):
+    """Titre de balise <title> : 60 caractères maximum, sans suffixe de marque.
+    Priorité à 'seo_title' si présent dans le sujet, sinon le titre coupé proprement."""
+    t = topic.get('seo_title') or topic['title']
+    if len(t) <= 60:
+        return t
+    cut = t[:60].rsplit(' ', 1)[0].rstrip(' :,;-')
+    return cut
+
+def seo_desc(data):
+    """Meta description : 160 caractères maximum."""
+    d = data['meta_description']
+    if len(d) <= 160:
+        return d
+    return d[:159].rsplit(' ', 1)[0].rstrip(' :,;-') + '…'
+
+def h1_html(topic):
+    """H1 complet : le début du titre (mot-clé principal) + la fin mise en couleur."""
+    end_plain = re.sub(r'<[^>]+>', '', topic['h1_end']).rstrip('.')
+    title = topic['title']
+    if end_plain and title.endswith(end_plain):
+        return html_escape(title[:-len(end_plain)]) + topic['h1_end']
+    return topic['h1_end']
 
 def get_article_data(topic):
     return ARTICLES_DATA[topic['slug']]
@@ -753,11 +788,11 @@ def build_article_html(topic, data, pub_date, pub_date_fr):
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0" />
   <meta name="theme-color" content="#1a2536" />
 
-  <title>{html_escape(topic['title'])} · Digital Dreamsbox</title>
-  <meta name="description" content="{html_escape(data['meta_description'])}" />
+  <title>{html_escape(seo_title(topic))}</title>
+  <meta name="description" content="{html_escape(seo_desc(data))}" />
   <link rel="canonical" href="https://{CFG["domain"]}/pages/journal/{topic['slug']}.html" />
   <meta property="og:type" content="article" />
-  <meta property="og:title" content="{html_escape(topic['title'])}" />
+  <meta property="og:title" content="{html_escape(seo_title(topic))}" />
   <meta property="og:description" content="{html_escape(data['og_description'])}" />
   <meta property="og:image" content="https://{CFG["domain"]}/{CFG["og_image"]}" />
   <link rel="icon" type="image/x-icon" href="../../favicon.ico" />
@@ -816,7 +851,7 @@ def build_article_html(topic, data, pub_date, pub_date_fr):
         <span>{topic['category']}</span>
       </div>
       <span class="eyebrow reveal">{topic['type']} · {topic['duration']} min · {topic['category']}</span>
-      <h1 class="reveal" style="--rd:60ms;">{topic['h1_end']}</h1>
+      <h1 class="reveal" style="--rd:60ms;">{h1_html(topic)}</h1>
     </div>
     <p class="lede reveal" style="--rd:140ms;">{data['lede']}</p>
   </div>
@@ -933,6 +968,9 @@ def update_sitemap(topic, pub_date):
 def main():
     state = load_state()
     topic = pick_topic(state)
+    if topic is None:
+        print("Stock d'articles pré-rédigés épuisé : rien publié. Ajouter de nouveaux articles dans TOPICS / ARTICLES_DATA.")
+        return
 
     print(f"Sujet choisi : {topic['title']}")
 
