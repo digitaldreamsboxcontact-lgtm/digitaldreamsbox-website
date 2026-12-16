@@ -113,13 +113,13 @@ TEMPLATE = """<!doctype html>
   <meta property="og:title" content="Fiche Google Business à {nom} — Digital Dreamsbox">
   <meta property="og:description" content="Votre fiche Google tourne 52 semaines par an. Vous ne touchez à rien. Essai 2 mois sans engagement. {nom}, {region}.">
   <meta property="og:url" content="https://digitaldreamsbox.com/fiche-google-business-{slug}.html">
-  <meta property="og:image" content="https://digitaldreamsbox.com/assets/og/default.jpg">
+  <meta property="og:image" content="https://digitaldreamsbox.com/assets/og-image.webp">
   <meta property="og:site_name" content="Digital Dreamsbox">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Fiche Google Business à {nom} — Digital Dreamsbox">
   <meta name="twitter:description" content="Votre fiche Google tourne 52 semaines par an. Essai 2 mois sans engagement. {nom}.">
-  <meta name="twitter:image" content="https://digitaldreamsbox.com/assets/og/default.jpg">
+  <meta name="twitter:image" content="https://digitaldreamsbox.com/assets/og-image.webp">
 
   <link rel="icon" type="image/x-icon" href="favicon.ico" /><link rel="icon" type="image/png" href="favicon-light.png">
   <link rel="apple-touch-icon" href="favicon-light.png">

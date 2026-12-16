@@ -121,13 +121,13 @@ TEMPLATE = """<!doctype html>
   <meta property="og:title" content="Automatisation entreprises {nom} — Digital Dreamsbox">
   <meta property="og:description" content="Gagnez 10 à 15 heures par semaine. Relances auto, assistant WhatsApp, devis automatisé. Audit gratuit sans engagement. {nom}, {region}.">
   <meta property="og:url" content="https://digitaldreamsbox.com/automatisation-{slug}.html">
-  <meta property="og:image" content="https://digitaldreamsbox.com/assets/og/default.jpg">
+  <meta property="og:image" content="https://digitaldreamsbox.com/assets/og-image.webp">
   <meta property="og:site_name" content="Digital Dreamsbox">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Automatisation entreprises {nom} — Digital Dreamsbox">
   <meta name="twitter:description" content="Gagnez 10 à 15 heures par semaine. Audit gratuit sans engagement. {nom}, {region}.">
-  <meta name="twitter:image" content="https://digitaldreamsbox.com/assets/og/default.jpg">
+  <meta name="twitter:image" content="https://digitaldreamsbox.com/assets/og-image.webp">
 
   <link rel="icon" type="image/x-icon" href="favicon.ico" /><link rel="icon" type="image/png" href="favicon-light.png">
   <link rel="apple-touch-icon" href="favicon-light.png">
